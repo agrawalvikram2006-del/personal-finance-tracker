@@ -1,0 +1,21 @@
+date,category,amount,description
+2025-01-05,Food,45.50,Grocery shopping
+2025-01-08,Transport,25.00,Bus pass
+2025-01-12,Entertainment,60.00,Movie tickets
+2025-01-15,Utilities,120.00,Electric bill
+2025-01-20,Food,38.75,Restaurant
+2025-02-03,Transport,30.00,Fuel
+2025-02-07,Food,52.00,Grocery shopping
+2025-02-14,Entertainment,85.00,Concert
+2025-02-18,Healthcare,45.00,Pharmacy
+2025-02-22,Utilities,115.00,Internet bill
+2025-03-01,Food,41.25,Grocery shopping
+2025-03-05,Transport,28.00,Metro card
+2025-03-10,Shopping,150.00,Clothing
+2025-03-15,Utilities,118.00,Water bill
+2025-03-20,Food,55.00,Restaurant
+2025-04-02,Entertainment,40.00,Streaming subscription
+2025-04-08,Food,48.00,Grocery shopping
+2025-04-12,Transport,32.00,Fuel
+2025-04-18,Healthcare,75.00,Doctor visit
+2025-04-25,Shopping,90.00,Electronics
